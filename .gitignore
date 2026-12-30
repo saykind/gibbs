@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+.venv/
+.pytest_cache/
+build/
+# The manual's original, kept out of the repository on purpose.
+/Gibbs_manual.pdf

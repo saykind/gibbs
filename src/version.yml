@@ -1,0 +1,5 @@
+# Version of the manual itself, X.Y.Z:
+#  - X: major; set by the owner.
+#  - Y: a new or removed section, or a reordering.
+#  - Z: any minor change (typo, wording, a value).
+version: 1.0.0

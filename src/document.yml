@@ -1,0 +1,5 @@
+# Title-page details for the PDF. The version lives in version.yml.
+repo_url: https://github.com/saykind/gibbs
+document_number: GIBBS-001
+authors:
+  - {name: David Saykin, email: saykindavid@gmail.com}
