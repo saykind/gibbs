@@ -3,4 +3,4 @@ name = "gibbs"
 version = "1.0.0"
 description = "A manual for people who look after Gibbs the dog"
 requires-python = ">=3.12,<3.13"
-dependencies = ["doc-quarto==0.3.0"]
+dependencies = ["doc-quarto==0.3.1"]

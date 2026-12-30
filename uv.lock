@@ -22,7 +22,7 @@ wheels = [
 
 [[package]]
 name = "doc-quarto"
-version = "0.3.0"
+version = "0.3.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "defusedxml" },
@@ -31,9 +31,9 @@ dependencies = [
     { name = "pytest" },
     { name = "pyyaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/cf/a6/3663faf79232303f62a797df91312352ddaec1a9fc3870ccd5b248d1c47d/doc_quarto-0.3.0.tar.gz", hash = "sha256:3e6dab8403c3726eef67c26a36f6d289b95e6b888059ca147bc85f3a173c4773", size = 2038952, upload-time = "2026-12-30T07:35:52.369Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/94/b3/437623469fb5490fe887f0f9a0614def5f618181cb87cb7348ece27e14f1/doc_quarto-0.3.1.tar.gz", hash = "sha256:28706c3a8ec032fb9645c92744bd2338e0f5fe3a9ff51d12be21b16914ff9ab9", size = 2042211, upload-time = "2026-12-30T07:57:16.788Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f9/a8/0b6836f1da08d7dc1c0da9d07d9a728c9e5a0c65c7162d469ee8dfcdcf2d/doc_quarto-0.3.0-py3-none-any.whl", hash = "sha256:97a58e7519d75707e6bad3ebb376e110a25d3f577e7f936ad19523bd45746b8e", size = 2051148, upload-time = "2026-12-30T07:35:50.943Z" },
+    { url = "https://files.pythonhosted.org/packages/8d/07/173a3bf05cd84d4a15434a9c69452117c384549052fce9f2484a44e7592f/doc_quarto-0.3.1-py3-none-any.whl", hash = "sha256:25d3f1a7a0c9f5aff052b04fdf2d3bd1b5fdc328557ed292b0d5c9a8d6657485", size = 2050847, upload-time = "2026-12-30T07:57:15.653Z" },
 ]
 
 [[package]]
@@ -63,7 +63,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "doc-quarto", specifier = "==0.3.0" }]
+requires-dist = [{ name = "doc-quarto", specifier = "==0.3.1" }]
 
 [[package]]
 name = "iniconfig"
