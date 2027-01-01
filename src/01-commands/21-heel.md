@@ -1,6 +1,6 @@
 # Heel
 
-![Double-tap the side of your leg and say heel; Gibbs walks at your left side, watching you.](figures/21-heel.png){width=80%}
+![Double-tap the side of your leg and say heel; Gibbs walks at your left side, watching you.](figures/21-heel.png){height=7cm}
 
 - Double-tap the side of your leg (with your arm fully touching your body) and say **heel**.
 - He is supposed to walk by your left side, paying attention to you:
