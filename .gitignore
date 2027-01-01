@@ -5,3 +5,5 @@ __pycache__/
 build/
 # The manual's original, kept out of the repository on purpose.
 /Gibbs_manual.pdf
+# Personal reference photos for the illustrations; only the finished art is committed.
+/photos/
