@@ -1,4 +1,4 @@
 # Back
 
-- From **seated** position, Gibbs move backwards a little bit.
-- Gesture is arm straight, hand down, and hand make "go away" motion waving forward.
+- From the **sit** position, Gibbs moves backwards a little bit.
+- Hand signal: keep your arm straight with the hand down, and wave it forward in a "go away" motion.

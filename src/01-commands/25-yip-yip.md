@@ -1,3 +1,3 @@
 # Yip-Yip
 
-- **Yip-yip** ot **hip-hip** is the command to make gibbs jump onto something. Useful for when you want him to jump inside the trunk of the car.
+- **Yip-yip** or **hip-hip** is the command to make Gibbs jump onto something. It is useful when you want him to jump into the trunk of the car.

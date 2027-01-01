@@ -1,3 +1,3 @@
 # Switch
 
-- Same as **heel** but on the right side.
+- Same as **heel**, but on the right side.
