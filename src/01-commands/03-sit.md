@@ -1,6 +1,6 @@
 # Sit
 
-![Bend your right elbow and raise your hand with the fingers gathered together, pointing up, while he sits.](figures/03-sit.png){width=90%}
+![Bend your right elbow and raise your hand with the fingers gathered together, pointing up, while he sits.](figures/03-sit.png){width=80%}
 
 - Hand signal: right elbow bent at 90°, forearm upright, all five fingertips pinched together and pointing up, palm toward you and the back of the hand toward him.
 - He can **sit** from a **down** position.

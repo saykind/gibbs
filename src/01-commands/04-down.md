@@ -1,6 +1,6 @@
 # Down
 
-![Raise your right arm straight up and he drops to the ground.](figures/04-down.png){width=90%}
+![Raise your right arm straight up and he drops to the ground.](figures/04-down.png){width=80%}
 
 - Hand signal: right arm raised straight up, with the open hand flat and the fingers together.
 - He can lie **down** from walking in a **heel** position.

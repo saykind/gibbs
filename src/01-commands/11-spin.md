@@ -1,6 +1,6 @@
 # Spin
 
-![Point your finger down and draw a small clockwise circle; Gibbs spins to his right.](figures/11-spin.png){width=90%}
+![Point your finger down and draw a small clockwise circle; Gibbs spins to his right.](figures/11-spin.png){width=80%}
 
 - Hand signal: point your right index finger down toward the ground and draw a small clockwise circle.
 - Gibbs swirls to the right side (he can't do other direction).
